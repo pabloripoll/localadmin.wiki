@@ -1,4 +1,4 @@
-# **· Listing registered domains:**
+#Listing registered domains
 List all domains registered by server plaform. 
 ```
 $ localnet domains
