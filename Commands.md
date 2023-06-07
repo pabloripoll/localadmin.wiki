@@ -1,6 +1,4 @@
-# Commands helper
-
-**· Listing registered domains:** \
+# **· Listing registered domains:** \
 List all domains registered by server plaform. 
 ```
 $ localnet domains
@@ -32,7 +30,7 @@ $ localnet domains:available
 $ localnet domains:available apache
 ```
 
-**· Update server domains:** \
+# **· Update server domains:** \
 Once a domain is created or updated, server must be restarted. To do so, run
 ```
 $ localnet domains:update
