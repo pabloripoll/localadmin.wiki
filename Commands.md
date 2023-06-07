@@ -1,4 +1,4 @@
-# **· Listing registered domains:** \
+# **· Listing registered domains:**
 List all domains registered by server plaform. 
 ```
 $ localnet domains
@@ -30,7 +30,7 @@ $ localnet domains:available
 $ localnet domains:available apache
 ```
 
-# **· Update server domains:** \
+# **· Update server domains:**
 Once a domain is created or updated, server must be restarted. To do so, run
 ```
 $ localnet domains:update
@@ -40,7 +40,7 @@ Above command can be executed for Apache server as well.
 $ localnet domains:update apache
 ```
 
-**· Searching for a registered domain:** \
+# **· Searching for a registered domain:**
 Search for a domain on nginx server
 ```
 $ localnet domains:like mydom
@@ -66,7 +66,7 @@ Domains registered on APACHE with name like: *mydom*
 [record] mydomain-old.localhost.conf
 ```
 
-**· Single root domain actions:** \
+# **· Single root domain actions:**
 Default top level domain is *.localhost* for is not necessary to add it when is used on local machine. For the following examples, *mydomain* will be used
 ```
 $ localnet domain mydomain
@@ -132,7 +132,7 @@ Domain configuration:
 </VirtualHost>
 ```
 
-**· Check domain status:** \
+# Check domain status
 To check out a domain existance and configuration
 ```
 $ localnet domain:status nginx mydomain
@@ -152,7 +152,7 @@ Set-Cookie: XSRF-TOKEN=eyJpdiI6InhUcDR4eEtwYmRFcHVvUDJob0pROEE9PSIsInZhbHVlIjoiM
 Set-Cookie: mydomain_session=eyJpdiI6InVZQU1WUEhxSUhGUXp3TG1EL2ZkT0E9PSIsInZhbHVlIjoiWkMvL2FBcnc2VWwyQ3hYWHR0MFZsL2NsMU5ESGxBYWtHL3lXbUU0SytWR2NsS1lPZmpEM2paVEJxWlFmaDBZZGVRMTJPMzM1YmJwOEkrbjRkemlrK1l4aXRiS0JqbFNWRzhSL0diMHMvTXIxYlVaOFRXNjhhdHM1K1cxd2x2T2MiLCJtYWMiOiJhODg2YzkyODllMGE5OTNiNTEyOGFlYmI0ZWY0ZmJmMTc1NmEzOGRjOTNmMDdlNDgxOTM0Y2ExODQ4ZmE5ZjRlIiwidGFnIjoiIn0%3D; expires=Mon, 05-Jun-2023 14:14:35 GMT; Max-Age=7200; path=/; httponly; samesite=lax
 ```
 
-**· Edit domain:** \
+# **· Edit domain:**
 To edit a Nginx domain server block there is two commands to performe it
 ```
 $ localnet domain mydomain edit
@@ -187,7 +187,7 @@ or
 $ localnet domain:edit apache mydomain
 ```
 
-**· Create domain:** \
+# **· Create domain:**
 Create domain by server platform. To cancel process press <CTRL> + <C> keys.
 ```
 $ localnet domain:create nginx mydomain
@@ -251,7 +251,7 @@ DIRECTORY: /var/www/golang/mydomain
 Are all the parameters correct? [y/n]:
 ```
 
-**· Put up domain:** \
+# **· Put up domain:**
 To put a domain up online in Nginx
 ```
 $ localnet domain:up mydomain
@@ -278,7 +278,7 @@ Domain mydomain.localhost has been put up online in NGINX platform.
 NGINX sites has been updated!
 ```
 
-**· Put down domain:** \
+# **· Put down domain:**
 To put a domain down offline in Nginx
 ```
 $ localnet domain:down mydomain
@@ -309,7 +309,7 @@ Domain mydomain.localhost has been put down offline in NGINX platform.
 NGINX sites has been updated!
 ```
 
-**· Remove domain from register:** \
+# **· Remove domain from register:**
 To remove of a domain registered on Nginx
 ```
 $ localnet domain:remove mydomain
